@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Pertahankan identitas visual terang sesuai desain Figma AmoCycle -->
+    <style name="Base.Theme.AmoCycle" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/amo_teal_button</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/amo_teal</item>
+        <item name="android:windowBackground">@color/amo_bg_page</item>
+        <item name="android:statusBarColor">@color/amo_teal</item>
+        <item name="android:navigationBarColor">@color/amo_teal</item>
+    </style>
+</resources>

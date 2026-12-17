@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand & Surface Palette (sesuai Figma AmoCycle) -->
+    <color name="amo_teal">#6BBAA9</color>
+    <color name="amo_teal_button">#4F9E8E</color>
+    <color name="amo_teal_dark">#2F7569</color>
+    <color name="amo_teal_light">#DDF2EC</color>
+    <color name="amo_teal_tint">#EBF4F2</color>
+    <color name="amo_teal_ring">#CBE9E2</color>
+
+    <color name="amo_navy">#132B40</color>
+    <color name="amo_text_primary">#1E293B</color>
+    <color name="amo_text_secondary">#64748B</color>
+    <color name="amo_bg_page">#F3F5F5</color>
+    <color name="amo_surface">#FFFFFF</color>
+    <color name="amo_divider">#E2E8F0</color>
+    <color name="amo_input_stroke">#D1DEDE</color>
+
+    <!-- Status Kualitas Air -->
+    <color name="status_safe_bg">#E1F7EB</color>
+    <color name="status_safe_text">#15803D</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_warning_text">#B45309</color>
+    <color name="status_danger_bg">#FDE8E8</color>
+    <color name="status_danger_text">#DC2626</color>
+    <color name="status_danger_bar">#E03E3E</color>
+    <color name="logout_border">#881322</color>
+    <color name="logout_text">#A61B2B</color>
+</resources>

@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="220dp"
+    android:viewportWidth="220"
+    android:viewportHeight="220">
+    <!-- Latar kolam air dengan modul pemantauan sensor -->
+    <path
+        android:fillColor="#DDF2EC"
+        android:pathData="M24,0h172a24,24 0,0 1,24 24v172a24,24 0,0 1,-24 24H24a24,24 0,0 1,-24 -24V24a24,24 0,0 1,24 -24z" />
+    <path
+        android:fillColor="#95D5C8"
+        android:pathData="M0,148Q55,134 110,148T220,148V220H0Z" />
+    <path
+        android:fillColor="#4F9E8E"
+        android:pathData="M0,168Q55,154 110,168T220,168V220H0Z" />
+    <!-- Pelampung sensor -->
+    <path
+        android:fillColor="#1E5A96"
+        android:pathData="M38,142h52a10,10 0,0 1,10 10v10a10,10 0,0 1,-10 10H38a10,10 0,0 1,-10 -10v-10a10,10 0,0 1,10 -10z" />
+    <path
+        android:fillColor="#1E5A96"
+        android:pathData="M130,142h52a10,10 0,0 1,10 10v10a10,10 0,0 1,-10 10h-52a10,10 0,0 1,-10 -10v-10a10,10 0,0 1,10 -10z" />
+    <!-- Unit panel pemantauan -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,66h64a8,8 0,0 1,8 8v56a8,8 0,0 1,-8 8H78a8,8 0,0 1,-8 -8V74a8,8 0,0 1,8 -8z" />
+    <path
+        android:fillColor="#132B40"
+        android:pathData="M72,56h76l-10,-16H82Z" />
+    <!-- Gelombang sinyal -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M94,30a22,22 0,0 1,32 0M86,20a34,34 0,0 1,48 0"
+        android:strokeWidth="3.5"
+        android:strokeColor="#2F7569"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#4F9E8E"
+        android:pathData="M88,88h44v8H88zM88,104h30v8H88z" />
+</vector>

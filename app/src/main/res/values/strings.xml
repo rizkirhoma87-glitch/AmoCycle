@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AmoCycle</string>
+    <string name="tagline">Wadah pengelola amonia udang menjadi pupuk organik</string>
+    <string name="nav_ponds">Kelola Kolam</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_profile">About</string>
+    <string name="status_safe">Aman</string>
+    <string name="status_warning">Waspada</string>
+    <string name="status_danger">Bahaya</string>
+</resources>

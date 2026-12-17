@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="220dp"
+    android:viewportWidth="220"
+    android:viewportHeight="220">
+    <!-- Latar daun & daur ulang limbah amonia menjadi pupuk organik -->
+    <path
+        android:fillColor="#DDF2EC"
+        android:pathData="M24,0h172a24,24 0,0 1,24 24v172a24,24 0,0 1,-24 24H24a24,24 0,0 1,-24 -24V24a24,24 0,0 1,24 -24z" />
+    <path
+        android:fillColor="#A7DDD1"
+        android:pathData="M0,160Q110,136 220,160V220H0Z" />
+    <!-- Batang & daun tanaman -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M110,166V92"
+        android:strokeWidth="6"
+        android:strokeColor="#2F7569"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#4F9E8E"
+        android:pathData="M110,124C84,124 68,106 68,84C92,84 110,98 110,124Z" />
+    <path
+        android:fillColor="#2F7569"
+        android:pathData="M110,108C136,108 154,90 154,68C130,68 110,82 110,108Z" />
+    <!-- Tetesan nutrisi amonia terolah -->
+    <path
+        android:fillColor="#1E5A96"
+        android:pathData="M110,36C110,36 126,56 126,66a16,16 0,1 1,-32 0C94,56 110,36 110,36Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,162h96v22H62z" />
+    <path
+        android:fillColor="#132B40"
+        android:pathData="M74,170h72v6H74z" />
+</vector>

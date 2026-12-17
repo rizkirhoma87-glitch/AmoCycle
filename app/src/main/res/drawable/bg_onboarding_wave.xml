@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="390dp"
+    android:height="64dp"
+    android:viewportWidth="390"
+    android:viewportHeight="64">
+    <!-- Puncak gelombang transisi putih ke teal pada Onboarding -->
+    <path
+        android:fillColor="#6BBAA9"
+        android:pathData="M0,48C72,48 118,8 195,8C272,8 318,48 390,48V64H0Z" />
+</vector>

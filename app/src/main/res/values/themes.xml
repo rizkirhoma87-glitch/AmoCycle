@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.AmoCycle" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/amo_teal_button</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/amo_teal</item>
+        <item name="android:windowBackground">@color/amo_bg_page</item>
+        <item name="android:statusBarColor">@color/amo_teal</item>
+        <item name="android:navigationBarColor">@color/amo_teal</item>
+    </style>
+
+    <style name="Theme.AmoCycle" parent="Base.Theme.AmoCycle" />
+
+    <style name="Theme.AmoCycle.LightBar" parent="Theme.AmoCycle">
+        <item name="android:statusBarColor">@color/amo_bg_page</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="CircleImageView" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
